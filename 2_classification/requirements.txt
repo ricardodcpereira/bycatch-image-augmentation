@@ -1,0 +1,18 @@
+# Python >= 3.11 recommended.
+#
+# GPU notes:
+#   - macOS (Apple Silicon): the default PyPI wheel below includes MPS support.
+#     No extra step needed; `torch.backends.mps.is_available()` should return True.
+#   - NVIDIA CUDA: install the CUDA build of torch/torchvision from the PyTorch
+#     index, e.g. `pip install --index-url https://download.pytorch.org/whl/cu124 \
+#         torch torchvision` (pick the CUDA tag matching your driver).
+#   - CPU-only: the wheels below already work.
+
+torch>=2.11,<2.12
+torchvision>=0.26,<0.27
+numpy>=2.2
+pandas>=2.3
+scikit-learn>=1.7
+Pillow>=11.2
+matplotlib>=3.10
+tqdm>=4.67

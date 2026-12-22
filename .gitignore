@@ -1,0 +1,38 @@
+# Images and model outputs (not part of the repository)
+images/
+images_failed/
+output*/
+output_cv/
+output_eval/
+experiments/
+experiments_grouped/
+*.pth
+*.pt
+*.zip
+
+# Data and annotations (not shared)
+4_analysis/data/
+splits/
+splits*.json
+segmentation_masks.json
+yolo-bboxes/
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Secrets and system files
+.env
+.DS_Store
+Thumbs.db
+desktop.ini
+
